@@ -6,7 +6,7 @@
 
 3rd-year Computer Engineering student at KMITL Prince of Chumphon
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=800&color=2563EB&center=true&vCenter=true&width=435&lines=Frontend+Developer;Next.js+%2B+TypeScript;Building+web+apps)](https://github.com/BXNK4042)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=800&color=2563EB&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Python+%2B+TypeScript;Building+web+apps)](https://github.com/BXNK4042)
 
 </div>
 
@@ -34,8 +34,6 @@
 
 [![StoreMate POS](https://github-readme-stats.vercel.app/api/pin/?username=BXNK4042&repo=storemate_pos)](https://github.com/BXNK4042/storemate_pos)
 [![CE50](https://github-readme-stats.vercel.app/api/pin/?username=BXNK4042&repo=ce50_v2)](https://github.com/BXNK4042/ce50_v2)
-[![MoneyVault](https://github-readme-stats.vercel.app/api/pin/?username=BXNK4042&repo=money_management)](https://github.com/BXNK4042/money_management)
-[![Simple POS](https://github-readme-stats.vercel.app/api/pin/?username=BXNK4042&repo=simple_pos_)](https://github.com/BXNK4042/simple_pos_)
 
 ## GitHub stats
 
