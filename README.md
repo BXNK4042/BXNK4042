@@ -16,7 +16,6 @@
 
 - Previously worked as a Frontend Developer at SCG Thung Song
 - Mostly work in Next.js
-- Also used NestJS and Microsoft SQL Server there
 
 ## Tech
 
